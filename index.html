@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MasGAFFA — Personal Journal</title>
+<style>
+:root{--ink:#171717;--muted:#777;--line:#e8e5df;--paper:#faf9f6;--accent:#b54b32}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line);background:#faf9f6}.top{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:800 22px Arial,sans-serif;letter-spacing:-1.2px}.brand span{color:var(--accent)}nav{display:flex;gap:24px;font:12px Arial,sans-serif;color:#555}
+.hero{padding:72px 0 58px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1.4fr .6fr;gap:40px;align-items:end}
+.eyebrow,.meta,.btn,.section-label{font:11px Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(48px,8vw,88px);line-height:.94;letter-spacing:-4px;margin:18px 0}.hero p{font-size:18px;line-height:1.6;color:#555;max-width:620px}
+.hero-aside{border-left:2px solid var(--accent);padding-left:20px;font-size:15px;line-height:1.7;color:#555}
+main{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:64px;padding:48px 0}
+.section-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding-bottom:14px;margin-bottom:24px}
+h2{font-size:26px;margin:0;letter-spacing:-.7px}.post{padding:0 0 30px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.post h3{font-size:30px;line-height:1.1;letter-spacing:-.8px;margin:10px 0}.post p{font-size:16px;line-height:1.65;color:#555}
+.post-img{width:100%;height:220px;object-fit:cover;background:#e7e2d9;margin:10px 0 4px}
+.actions{display:flex;gap:18px;align-items:center;font:12px Arial,sans-serif;color:#666;margin-top:16px}
+button{border:0;background:none;color:inherit;cursor:pointer;font:inherit;padding:0}button:hover{color:var(--accent)}
+.like.liked{color:var(--accent)}.comments{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line);font:13px Arial,sans-serif}
+.comment{padding:7px 0;color:#555}.comment strong{color:#222}.comment-form{display:flex;gap:8px;margin-top:10px}
+input,textarea{width:100%;border:1px solid var(--line);background:white;padding:10px;font:13px Arial,sans-serif}
+.comment-form button,.admin button{background:var(--ink);color:white;padding:10px 14px;white-space:nowrap}
+aside section{margin-bottom:38px}.side-title{font:11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:16px}
+.bio{font-size:15px;line-height:1.7;color:#555}.facts{font:13px Arial,sans-serif;line-height:2;color:#555}
+.tag{display:inline-block;border:1px solid var(--line);padding:6px 9px;margin:4px 3px 0 0;font:11px Arial,sans-serif;color:#666}
+.admin{background:#f0eee8;padding:18px}.admin h3{font-size:20px;margin:0 0 8px}.admin p{font:12px Arial,sans-serif;color:#666;line-height:1.5}
+.admin input,.admin textarea{margin:6px 0}.admin textarea{min-height:90px;resize:vertical}.admin .row{display:flex;gap:8px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#777;font:11px Arial,sans-serif;display:flex;justify-content:space-between}
+@media(max-width:760px){.wrap{padding:0 19px}nav{gap:12px}.hero{grid-template-columns:1fr;padding:48px 0 36px;gap:16px}h1{letter-spacing:-2.5px}.hero-aside{max-width:440px}main{grid-template-columns:1fr;gap:35px;padding-top:34px}aside{display:grid;grid-template-columns:1fr 1fr;gap:20px}.admin{grid-column:1/-1}.post h3{font-size:26px}}
+@media(max-width:440px){nav a:nth-child(2){display:none}.top{height:65px}.hero p{font-size:16px}aside{display:block}footer{gap:12px;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#">Mas<span>GAFFA</span>.</a><nav><a href="#cerita">JURNAL</a><a href="#tentang">TENTANG</a><a href="#kontak">KONTAK</a></nav></div></header>
+<div class="wrap">
+<section class="hero">
+<div><div class="eyebrow">PERSONAL JOURNAL · EST. 2026</div><h1>Stories,<br>frames &<br>journeys.</h1><p>Ruang pribadi untuk berbagi cerita, karya, perjalanan, dan hal-hal yang sedang saya eksplorasi.</p></div>
+<div class="hero-aside">Halo, saya Gaffa. Seorang pelajar yang tertarik pada dunia multimedia, produksi video, live streaming, dan perjalanan.</div>
+</section>
+<main>
+<section id="cerita">
+<div class="section-head"><h2>Catatan terbaru</h2><span class="meta">JURNAL / 01</span></div>
+<div id="posts"></div>
+</section>
+<aside>
+<section id="tentang"><div class="side-title">Tentang saya</div><p class="bio">Saya Gaffa — pelajar dan kreator yang senang bercerita melalui kamera, tulisan, dan perjalanan.</p><div class="facts">Bantul, Indonesia<br>Multimedia · Videografi · Streaming</div></section>
+<section><div class="side-title">Yang saya suka</div><span class="tag">Videografi</span><span class="tag">Live Streaming</span><span class="tag">Bersepeda</span><span class="tag">Teknologi</span><span class="tag">Fotografi</span></section>
+<section><div class="side-title">Perjalanan</div><div class="facts">Pendidikan<br>Pengalaman & PKL<br>Proyek pilihan<br>Portofolio</div></section>
+<section class="admin"><h3>Ruang penulis</h3><p>Demo lokal: buat postingan untuk mencoba tampilan. Postingan tersimpan di browser ini.</p><input id="title" placeholder="Judul tulisan"><textarea id="body" placeholder="Ceritakan sesuatu..."></textarea><div class="row"><input id="category" placeholder="Kategori"><button onclick="addPost()">Terbitkan</button></div></section>
+</aside>
+</main>
+<footer id="kontak"><span>© 2026 MASGAFFA</span><span>Dibuat sebagai ruang cerita pribadi.</span></footer>
+</div>
+<script>
+const initial=[
+ {title:"Selamat datang di ruang cerita saya",category:"CATATAN",date:"21 DESEMBER 2026",body:"Ini adalah awal dari jurnal digital MasGAFFA. Di sini saya akan berbagi perjalanan, pengalaman, karya multimedia, dan cerita sehari-hari.",likes:0,comments:[]},
+ {title:"Di balik kamera dan cerita",category:"MULTIMEDIA",date:"21 DESEMBER 2026",body:"Bagi saya, kamera bukan hanya alat untuk merekam. Ia menjadi cara untuk menyimpan momen, menyampaikan informasi, dan membagikan sudut pandang.",likes:0,comments:[]}
+];
+let posts=JSON.parse(localStorage.getItem("mg_posts")||"null")||initial;
+function save(){localStorage.setItem("mg_posts",JSON.stringify(posts))}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){document.getElementById("posts").innerHTML=posts.map((p,i)=>`<article class="post"><div class="meta">${esc(p.category)} &nbsp;·&nbsp; ${esc(p.date)}</div><h3>${esc(p.title)}</h3><p>${esc(p.body).replace(/\n/g,"<br>")}</p><div class="actions"><button class="like ${p.liked?"liked":""}" onclick="like(${i})">♥ ${p.likes} SUKA</button><button onclick="document.getElementById('comments-${i}').scrollIntoView({behavior:'smooth'})">◯ ${p.comments.length} KOMENTAR</button></div><div class="comments" id="comments-${i}">${p.comments.map(c=>`<div class="comment"><strong>${esc(c.name)}:</strong> ${esc(c.text)}</div>`).join("")}<div class="comment-form"><input id="name-${i}" placeholder="Nama"><input id="comment-${i}" placeholder="Tulis komentar..."><button onclick="comment(${i})">Kirim</button></div></div></article>`).join("")}
+function like(i){posts[i].likes++;posts[i].liked=true;save();render()}
+function comment(i){let n=document.getElementById("name-"+i).value.trim()||"Pengunjung",t=document.getElementById("comment-"+i).value.trim();if(!t)return;posts[i].comments.push({name:n,text:t});save();render()}
+function addPost(){let t=document.getElementById("title").value.trim(),b=document.getElementById("body").value.trim(),c=document.getElementById("category").value.trim()||"JURNAL";if(!t||!b){alert("Isi judul dan cerita terlebih dahulu.");return}posts.unshift({title:t,body:b,category:c.toUpperCase(),date:new Date().toLocaleDateString("id-ID",{day:"2-digit",month:"long",year:"numeric"}).toUpperCase(),likes:0,comments:[]});save();render();document.getElementById("title").value="";document.getElementById("body").value="";}
+render();
+</script>
+</body></html>
